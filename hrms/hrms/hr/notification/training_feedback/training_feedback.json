@@ -1,0 +1,26 @@
+{
+ "attach_print": 0,
+ "channel": "Email",
+ "creation": "2017-08-11 03:17:11.769210",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Training Result",
+ "enabled": 1,
+ "event": "Submit",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "<p>{{ _(\"Hello\") }},</p>\n\n<p>You attended training {{ frappe.utils.get_link_to_form(\n\t\"Training Event\", doc.training_event) }}</p>\n\n<p>{{ _(\"Please share your feedback to the training by clicking on 'Training Feedback' and then 'New'\") }}</p>\n",
+ "message_type": "HTML",
+ "modified": "2026-10-31 02:55:00.000000",
+ "modified_by": "Administrator",
+ "module": "HR",
+ "name": "Training Feedback",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "email_by_document_field": "employee_emails"
+  }
+ ],
+ "subject": "Please Share your Feedback For {{ doc.training_event }}"
+}

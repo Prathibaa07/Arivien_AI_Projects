@@ -1,0 +1,14 @@
+mkdir -p config
+cat << 'EOF' > config/config.yml
+mqtt:
+  enabled: false
+
+cameras:
+  dummy_camera:
+    enabled: false
+    ffmpeg:
+      inputs:
+        - path: rtsp://127.0.0.1:554/dummy
+          roles:
+            - detect
+EOF

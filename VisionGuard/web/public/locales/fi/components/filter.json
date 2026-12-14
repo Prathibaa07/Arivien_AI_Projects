@@ -1,0 +1,140 @@
+{
+  "filter": "Suodatin",
+  "dates": {
+    "selectPreset": "Valitse esiasettelu…",
+    "all": {
+      "title": "Kaikki päivämäärät",
+      "short": "Päivämäärät"
+    }
+  },
+  "more": "Lisää suodattimia",
+  "reset": {
+    "label": "Palauta suodattimet oletusarvoihin"
+  },
+  "labels": {
+    "count_one": "{{count}} nimike",
+    "label": "Nimikkeet",
+    "all": {
+      "title": "Kaikki nimikkeet",
+      "short": "Nimikkeet"
+    },
+    "count_other": "{{count}} nimikettä"
+  },
+  "zones": {
+    "label": "Alueet",
+    "all": {
+      "title": "Kaikki alueet",
+      "short": "Alueet"
+    }
+  },
+  "timeRange": "Aikaikkuna",
+  "subLabels": {
+    "label": "Alinimikkeet",
+    "all": "Kaikki alinimikkeet"
+  },
+  "score": "Piste",
+  "estimatedSpeed": "Arvioitu nopeus {{unit}}",
+  "features": {
+    "label": "Piirteet",
+    "hasVideoClip": "Videoleike löytyy",
+    "submittedToFrigatePlus": {
+      "label": "Lähetetty Frigate+:aan",
+      "tips": "Sinun on ensin suodatettava seuratut kohteet, joilla on tilannekuva.<br /><br />Kohteita, joilla ei ole tilannekuvaa, ei voida lähettää Frigate+:aan."
+    },
+    "hasSnapshot": "Tilannekuva löytyy"
+  },
+  "sort": {
+    "label": "Järjestä",
+    "dateAsc": "Päivämäärä (Nouseva)",
+    "dateDesc": "Päivämäärä (Laskeva)",
+    "scoreAsc": "Kohteen pisteet (Nouseva)",
+    "scoreDesc": "Kohteen pisteet (Laskeva)",
+    "speedAsc": "Arvioitu nopeus (Nouseva)",
+    "speedDesc": "Arvioitu nopeus (Laskeva)",
+    "relevance": "Vastaavuus"
+  },
+  "cameras": {
+    "label": "Kamerasuodatin",
+    "all": {
+      "title": "Kaikki kamerat",
+      "short": "Kamerat"
+    }
+  },
+  "classes": {
+    "label": "Luokat",
+    "all": {
+      "title": "Kaikki luokat"
+    },
+    "count_one": "{{count}} Luokka",
+    "count_other": "{{count}} Luokkaa"
+  },
+  "recognizedLicensePlates": {
+    "clearAll": "Tyhjennä kaikki",
+    "title": "Tunnistetut rekisterikilvet",
+    "loadFailed": "Tunnistettujen rekisterikilpien lataaminen epäonnistui.",
+    "loading": "Ladataan tunnistettuja rekisterikilpiä…",
+    "placeholder": "Kirjoita hakeaksesi rekisterikilpeä…",
+    "noLicensePlatesFound": "Rekisterikilpiä ei löytynyt.",
+    "selectPlatesFromList": "Valitse yksi tai useampi rekisterikilpi luettelosta.",
+    "selectAll": "Valitse kaikki"
+  },
+  "logSettings": {
+    "allLogs": "Kaikki lokit",
+    "filterBySeverity": "Suodata lokit vakavuuden mukaan",
+    "label": "Suodatuksen lokitaso",
+    "loading": {
+      "title": "Ladataan",
+      "desc": "Kun lokinäkymä on vieritetty alas, uudet lokimerkinnät ilmestyvät siihen automaattisesti sitä mukaa, kun niitä lisätään."
+    },
+    "disableLogStreaming": "Poista lokien suoratoisto käytöstä"
+  },
+  "trackedObjectDelete": {
+    "title": "Vahvista poisto",
+    "toast": {
+      "error": "Seurattujen kohteiden poistaminen epäonnistui: {{errorMessage}}",
+      "success": "Seurattavat kohteet poistettu onnistuneesti."
+    },
+    "desc": "Näiden {{objectLength}} seurattavan kohteen poistaminen poistaa tilannevedoksen, mahdolliset tallennetut upotukset (embeddings) sekä kaikki kohteiden elinkaareen liittyvät merkinnät. Historianäkymässä (History view) olevia tallenteita näistä seurattavista kohteista <em>EI</em> poisteta.<br /><br />Haluatko varmasti jatkaa?<br /><br />Pidä <em>Vaihto</em>-näppäintä painettuna, jos haluat ohittaa tämän vahvistusikkunan jatkossa."
+  },
+  "attributes": {
+    "label": "Luokitusominaisuudet",
+    "all": "Kaikki ominaisuudet"
+  },
+  "review": {
+    "showReviewed": "Näytä tarkastetut"
+  },
+  "motion": {
+    "showMotionOnly": "Näytä ainoastaan liike"
+  },
+  "explore": {
+    "settings": {
+      "title": "Asetukset",
+      "defaultView": {
+        "title": "Oletusnäkymä",
+        "summary": "Yhteenveto",
+        "desc": "Kun suodattimia ei ole valittu, näytä yhteenveto kunkin tunnisteen uusimmista seuratuista kohteista tai näytä suodattamaton taulukko.",
+        "unfilteredGrid": "Suodattamaton taulukko"
+      },
+      "gridColumns": {
+        "title": "Taulukon sarakkeet",
+        "desc": "Valitse sarakkeiden määrä taulukkonäkymässä."
+      },
+      "searchSource": {
+        "label": "Hakulähde",
+        "desc": "Valitse, haluatko etsiä seurattavia kohteita pikkukuvista vai kuvauksista.",
+        "options": {
+          "thumbnailImage": "Pienoiskuva",
+          "description": "Kuvaus"
+        }
+      }
+    },
+    "date": {
+      "selectDateBy": {
+        "label": "Valitse suodatuspäivämäärä"
+      }
+    }
+  },
+  "zoneMask": {
+    "filterBy": "Suodata vyöhykemaskin perusteella"
+  }
+}

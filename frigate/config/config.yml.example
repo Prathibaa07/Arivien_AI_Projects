@@ -1,14 +1,16 @@
-mkdir -p config
-cat << 'EOF' > config/config.yml
 mqtt:
-  enabled: false
+  host: mqtt
 
 cameras:
-  dummy_camera:
-    enabled: false
+  test:
     ffmpeg:
       inputs:
-        - path: rtsp://127.0.0.1:554/dummy
+        - path: /media/frigate/car-stopping.mp4
+          input_args: -re -stream_loop -1 -fflags +genpts
           roles:
             - detect
-EOF
+            - rtmp
+    detect:
+      height: 1080
+      width: 1920
+      fps: 5

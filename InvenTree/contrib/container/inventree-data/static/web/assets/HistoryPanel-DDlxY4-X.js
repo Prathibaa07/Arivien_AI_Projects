@@ -1,0 +1,2 @@
+import{j as e,ar as a,i as n,am as r,aE as i,r as u}from"./index-IgIktkoT.js";import{A as S}from"./AuditLogTable-X06FlPdq.js";import{bF as l}from"./DesktopAppView-DyyjHqeE.js";function f(){const t=r(),s=i();return u.useMemo(()=>s.isSet("AUDIT_LOG_ENABLED")&&t.isSet("DISPLAY_HISTORY_TAB",!1),[t,s])}function g({model_type:t,model_id:s,visible:o}){return{name:"history",label:n._({id:"0caMy7"}),icon:e.jsx(l,{}),hidden:!o,content:o&&t&&s?e.jsx(S,{modelType:t,modelId:s}):e.jsx(a,{})}}export{g as H,f as u};
+//# sourceMappingURL=HistoryPanel-DDlxY4-X.js.map

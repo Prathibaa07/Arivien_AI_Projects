@@ -1,0 +1,2 @@
+import{j as e,ar as i,i as s}from"./index-IgIktkoT.js";import{P as m}from"./ParameterTable-DslyKe-H.js";import{K as l}from"./DesktopAppView-DyyjHqeE.js";function x({model_type:t,model_id:a,hidden:o,allowEdit:r=!0,parameter_count:n}){return{name:"parameters",label:s._({id:"F18WP3"}),icon:e.jsx(l,{}),hotkey:"mod+Shift+P",hidden:o??!1,notification_dot:n?"info":null,content:t&&a?e.jsx(m,{allowEdit:r,modelType:t,modelId:a}):e.jsx(i,{})}}export{x as P};
+//# sourceMappingURL=ParametersPanel-Dan5zsDv.js.map

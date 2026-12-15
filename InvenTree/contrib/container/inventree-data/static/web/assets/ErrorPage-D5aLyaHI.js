@@ -1,0 +1,2 @@
+import{aY as i,r as s,i as e,j as a}from"./index-IgIktkoT.js";import{bT as u}from"./DesktopAppView-DyyjHqeE.js";import{q as f}from"./Expand-DqRzygZT.js";import"./ThemeContext-D6Xs5eyt.js";function m(t){i(()=>{typeof t=="string"&&t.trim().length>0&&(document.title=t.trim())},[t])}function E(){const t=f(),[r,o]=s.useState(e._({id:"SlfejT"}));return m(r),s.useEffect(()=>{t?.statusText&&o(e._({id:"TpqeIh",values:{0:t.statusText}}))},[t]),a.jsx(u,{title:r,message:e._({id:"MVDSZK"})})}export{E as default};
+//# sourceMappingURL=ErrorPage-D5aLyaHI.js.map

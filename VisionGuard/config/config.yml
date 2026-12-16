@@ -1,0 +1,59 @@
+mqtt:
+  enabled: false
+
+detectors:
+  cpu1:
+    type: cpu
+    num_threads: 2
+
+record:
+  enabled: true
+  alerts:
+    retain:
+      days: 1
+  detections:
+    retain:
+      days: 1
+
+  continuous:
+    days: 0
+  motion:
+    days: 1
+snapshots:
+  enabled: true
+  timestamp: true
+  bounding_box: true
+  retain:
+    default: 1
+
+objects:
+  track:
+    - person
+    - car
+    - bicycle
+    - dog
+    - cat
+  filters:
+    person:
+      min_score: 0.4
+      threshold: 0.5
+
+cameras:
+  test_cam:
+    enabled: true
+    ffmpeg:
+      inputs:
+        - path: /media/frigate/test.mp4
+          input_args: -re -stream_loop -1 -fflags +genpts
+          roles:
+            - detect
+            - record
+    detect:
+      enabled: true
+      fps: 5
+    motion:
+      threshold: 25
+      contour_area: 10
+    snapshots:
+      enabled: true
+version: 0.18-0
